@@ -65,13 +65,37 @@
   <url>
     <loc>https://reeftone.app/why-underwater-videos-look-blue.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/why-underwater-videos-look-blue.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/warum-unterwasservideos-blau.html"/>
   </url>
   <url>
     <loc>https://reeftone.app/red-filter-vs-color-correction.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/red-filter-vs-color-correction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/rotfilter-vs-farbkorrektur.html"/>
   </url>
   <url>
     <loc>https://reeftone.app/underwater-color-correction-by-depth.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/underwater-color-correction-by-depth.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/unterwasser-farbkorrektur-nach-tiefe.html"/>
+  </url>
+  <url>
+    <loc>https://reeftone.app/de/warum-unterwasservideos-blau.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/why-underwater-videos-look-blue.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/warum-unterwasservideos-blau.html"/>
+  </url>
+  <url>
+    <loc>https://reeftone.app/de/rotfilter-vs-farbkorrektur.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/red-filter-vs-color-correction.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/rotfilter-vs-farbkorrektur.html"/>
+  </url>
+  <url>
+    <loc>https://reeftone.app/de/unterwasser-farbkorrektur-nach-tiefe.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeftone.app/underwater-color-correction-by-depth.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://reeftone.app/de/unterwasser-farbkorrektur-nach-tiefe.html"/>
   </url>
 </urlset>
