@@ -208,3 +208,9 @@ h2 { font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.2; margin: 0 0 12px; 
 .legal p { margin: 0 0 10px; }
 .legal h3 { font-size: 1rem; text-align: left; margin: 20px 0 4px; }
 .legal .meta { color: var(--muted); font-size: .9rem; }
+
+/* Guide pages: figures and left-aligned comparison tables */
+.legal figure { margin: 20px 0; }
+.legal figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.legal .cmp td { text-align: left; }
+.legal .table-wrap { margin: 16px 0; }
